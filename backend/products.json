@@ -1,0 +1,8422 @@
+[
+  {
+    "id": 1,
+    "sku": "MA-0001",
+    "name": "Noor Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0001.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 2,
+    "sku": "MA-0002",
+    "name": "Ayesha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0002.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 3,
+    "sku": "MA-0003",
+    "name": "Zara Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0003.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 4,
+    "sku": "MA-0004",
+    "name": "Meera Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0004.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "sku": "MA-0005",
+    "name": "Aara Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0005.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 6,
+    "sku": "MA-0006",
+    "name": "Lamiya Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0006.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 7,
+    "sku": "MA-0007",
+    "name": "Kiran Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0007.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 8,
+    "sku": "MA-0008",
+    "name": "Saba Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0008.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 9,
+    "sku": "MA-0009",
+    "name": "Rania Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0009.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 10,
+    "sku": "MA-0010",
+    "name": "Hania Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0010.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 11,
+    "sku": "MA-0011",
+    "name": "Anaya Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0011.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 12,
+    "sku": "MA-0012",
+    "name": "Irama Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0012.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 13,
+    "sku": "MA-0013",
+    "name": "Samia Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0013.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 14,
+    "sku": "MA-0014",
+    "name": "Aleena Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0014.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 15,
+    "sku": "MA-0015",
+    "name": "Rida Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0015.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 16,
+    "sku": "MA-0016",
+    "name": "Emaan Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0016.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 17,
+    "sku": "MA-0017",
+    "name": "Jannat Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0017.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 18,
+    "sku": "MA-0018",
+    "name": "Komal Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0018.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 19,
+    "sku": "MA-0019",
+    "name": "Sana Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0019.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 20,
+    "sku": "MA-0020",
+    "name": "Mawra Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0020.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 21,
+    "sku": "MA-0021",
+    "name": "Tuba Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0021.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 22,
+    "sku": "MA-0022",
+    "name": "Ayeza Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0022.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 23,
+    "sku": "MA-0023",
+    "name": "Mahira Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0023.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 24,
+    "sku": "MA-0024",
+    "name": "Yumna Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0024.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 25,
+    "sku": "MA-0025",
+    "name": "Aina Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0025.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 26,
+    "sku": "MA-0026",
+    "name": "Esha Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0026.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 27,
+    "sku": "MA-0027",
+    "name": "Nida Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0027.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 28,
+    "sku": "MA-0028",
+    "name": "Fiza Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0028.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 29,
+    "sku": "MA-0029",
+    "name": "Natasha Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0029.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 30,
+    "sku": "MA-0030",
+    "name": "Alishba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0030.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 31,
+    "sku": "MA-0031",
+    "name": "Hina Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0031.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 32,
+    "sku": "MA-0032",
+    "name": "Sadia Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0032.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 33,
+    "sku": "MA-0033",
+    "name": "Aisha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0033.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 34,
+    "sku": "MA-0034",
+    "name": "Bushra Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0034.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 35,
+    "sku": "MA-0035",
+    "name": "Rubina Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0035.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 36,
+    "sku": "MA-0036",
+    "name": "Farah Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0036.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 37,
+    "sku": "MA-0037",
+    "name": "Saira Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0037.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 38,
+    "sku": "MA-0038",
+    "name": "Naima Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0038.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 39,
+    "sku": "MA-0039",
+    "name": "Khadija Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0039.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 40,
+    "sku": "MA-0040",
+    "name": "Sumaiya Embroidered Suit",
+    "color": "Green",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0040.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 41,
+    "sku": "MA-0041",
+    "name": "Amna Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0041.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 42,
+    "sku": "MA-0042",
+    "name": "Maryam Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0042.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 43,
+    "sku": "MA-0043",
+    "name": "Iqra Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0043.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 44,
+    "sku": "MA-0044",
+    "name": "Rabia Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0044.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 45,
+    "sku": "MA-0045",
+    "name": "Areeba Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0045.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 46,
+    "sku": "MA-0046",
+    "name": "Laiba Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0046.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 47,
+    "sku": "MA-0047",
+    "name": "Mina Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0047.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 48,
+    "sku": "MA-0048",
+    "name": "Raea Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0048.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 49,
+    "sku": "MA-0049",
+    "name": "Hiba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0049.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 50,
+    "sku": "MA-0050",
+    "name": "Javeria Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0050.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 51,
+    "sku": "MA-0051",
+    "name": "Kainat Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0051.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 52,
+    "sku": "MA-0052",
+    "name": "Madiha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0052.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 53,
+    "sku": "MA-0053",
+    "name": "Umama Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0053.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 54,
+    "sku": "MA-0054",
+    "name": "Wajiha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0054.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 55,
+    "sku": "MA-0055",
+    "name": "Zoya Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0055.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 56,
+    "sku": "MA-0056",
+    "name": "Nayab Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0056.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 57,
+    "sku": "MA-0057",
+    "name": "Roshni Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0057.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 58,
+    "sku": "MA-0058",
+    "name": "Mishal Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0058.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 59,
+    "sku": "MA-0059",
+    "name": "Amina Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0059.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 60,
+    "sku": "MA-0060",
+    "name": "Hoor Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0060.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 61,
+    "sku": "MA-0061",
+    "name": "Gulfam Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0061.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 62,
+    "sku": "MA-0062",
+    "name": "Rabina Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0062.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 63,
+    "sku": "MA-0063",
+    "name": "Nabella Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0063.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 64,
+    "sku": "MA-0064",
+    "name": "Qurat Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0064.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 65,
+    "sku": "MA-0065",
+    "name": "Sibgha Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0065.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 66,
+    "sku": "MA-0066",
+    "name": "Tahmina Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0066.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 67,
+    "sku": "MA-0067",
+    "name": "Uzma Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0067.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 68,
+    "sku": "MA-0068",
+    "name": "Varda Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0068.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 69,
+    "sku": "MA-0069",
+    "name": "Warda Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0069.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 70,
+    "sku": "MA-0070",
+    "name": "Yasmeen Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0070.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 71,
+    "sku": "MA-0071",
+    "name": "Noor Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0071.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 72,
+    "sku": "MA-0072",
+    "name": "Ayesha Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0072.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 73,
+    "sku": "MA-0073",
+    "name": "Zara Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0073.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 74,
+    "sku": "MA-0074",
+    "name": "Meera Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0074.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 75,
+    "sku": "MA-0075",
+    "name": "Aara Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0075.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 76,
+    "sku": "MA-0076",
+    "name": "Lamiya Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0076.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 77,
+    "sku": "MA-0077",
+    "name": "Kiran Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0077.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 78,
+    "sku": "MA-0078",
+    "name": "Saba Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0078.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 79,
+    "sku": "MA-0079",
+    "name": "Rania Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0079.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 80,
+    "sku": "MA-0080",
+    "name": "Hania Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0080.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 81,
+    "sku": "MA-0081",
+    "name": "Anaya Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0081.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 82,
+    "sku": "MA-0082",
+    "name": "Irama Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0082.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 83,
+    "sku": "MA-0083",
+    "name": "Samia Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0083.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 84,
+    "sku": "MA-0084",
+    "name": "Aleena Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0084.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 85,
+    "sku": "MA-0085",
+    "name": "Rida Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0085.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 86,
+    "sku": "MA-0086",
+    "name": "Emaan Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0086.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 87,
+    "sku": "MA-0087",
+    "name": "Jannat Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0087.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 88,
+    "sku": "MA-0088",
+    "name": "Komal Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0088.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 89,
+    "sku": "MA-0089",
+    "name": "Sana Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0089.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 90,
+    "sku": "MA-0090",
+    "name": "Mawra Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0090.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 91,
+    "sku": "MA-0091",
+    "name": "Tuba Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0091.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 92,
+    "sku": "MA-0092",
+    "name": "Ayeza Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0092.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 93,
+    "sku": "MA-0093",
+    "name": "Mahira Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0093.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 94,
+    "sku": "MA-0094",
+    "name": "Yumna Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0094.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 95,
+    "sku": "MA-0095",
+    "name": "Aina Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0095.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 96,
+    "sku": "MA-0096",
+    "name": "Esha Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0096.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 97,
+    "sku": "MA-0097",
+    "name": "Nida Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0097.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 98,
+    "sku": "MA-0098",
+    "name": "Fiza Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0098.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 99,
+    "sku": "MA-0099",
+    "name": "Natasha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0099.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 100,
+    "sku": "MA-0100",
+    "name": "Alishba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0100.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 101,
+    "sku": "MA-0101",
+    "name": "Hina Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0101.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 102,
+    "sku": "MA-0102",
+    "name": "Sadia Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0102.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 103,
+    "sku": "MA-0103",
+    "name": "Aisha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0103.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 104,
+    "sku": "MA-0104",
+    "name": "Bushra Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0104.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 105,
+    "sku": "MA-0105",
+    "name": "Rubina Embroidered Suit",
+    "color": "Purple",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0105.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 106,
+    "sku": "MA-0106",
+    "name": "Farah Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0106.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 107,
+    "sku": "MA-0107",
+    "name": "Saira Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0107.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 108,
+    "sku": "MA-0108",
+    "name": "Naima Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0108.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 109,
+    "sku": "MA-0109",
+    "name": "Khadija Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0109.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 110,
+    "sku": "MA-0110",
+    "name": "Sumaiya Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0110.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 111,
+    "sku": "MA-0111",
+    "name": "Amna Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0111.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 112,
+    "sku": "MA-0112",
+    "name": "Maryam Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0112.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 113,
+    "sku": "MA-0113",
+    "name": "Iqra Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0113.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 114,
+    "sku": "MA-0114",
+    "name": "Rabia Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0114.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 115,
+    "sku": "MA-0115",
+    "name": "Areeba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0115.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 116,
+    "sku": "MA-0116",
+    "name": "Laiba Embroidered Suit",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0116.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 117,
+    "sku": "MA-0117",
+    "name": "Mina Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0117.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 118,
+    "sku": "MA-0118",
+    "name": "Raea Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0118.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 119,
+    "sku": "MA-0119",
+    "name": "Hiba Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0119.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 120,
+    "sku": "MA-0120",
+    "name": "Javeria Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0120.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 121,
+    "sku": "MA-0121",
+    "name": "Kainat Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0121.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 122,
+    "sku": "MA-0122",
+    "name": "Madiha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0122.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 123,
+    "sku": "MA-0123",
+    "name": "Umama Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0123.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 124,
+    "sku": "MA-0124",
+    "name": "Wajiha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0124.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 125,
+    "sku": "MA-0125",
+    "name": "Zoya Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0125.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 126,
+    "sku": "MA-0126",
+    "name": "Nayab Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0126.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 127,
+    "sku": "MA-0127",
+    "name": "Roshni Embroidered Suit",
+    "color": "Purple",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0127.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 128,
+    "sku": "MA-0128",
+    "name": "Mishal Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0128.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 129,
+    "sku": "MA-0129",
+    "name": "Amina Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0129.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 130,
+    "sku": "MA-0130",
+    "name": "Hoor Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0130.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 131,
+    "sku": "MA-0131",
+    "name": "Gulfam Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0131.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 132,
+    "sku": "MA-0132",
+    "name": "Rabina Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0132.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 133,
+    "sku": "MA-0133",
+    "name": "Nabella Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0133.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 134,
+    "sku": "MA-0134",
+    "name": "Qurat Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0134.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 135,
+    "sku": "MA-0135",
+    "name": "Sibgha Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0135.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 136,
+    "sku": "MA-0136",
+    "name": "Tahmina Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0136.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 137,
+    "sku": "MA-0137",
+    "name": "Uzma Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0137.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 138,
+    "sku": "MA-0138",
+    "name": "Varda Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0138.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 139,
+    "sku": "MA-0139",
+    "name": "Warda Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0139.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 140,
+    "sku": "MA-0140",
+    "name": "Yasmeen Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0140.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 141,
+    "sku": "MA-0141",
+    "name": "Noor Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0141.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 142,
+    "sku": "MA-0142",
+    "name": "Ayesha Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0142.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 143,
+    "sku": "MA-0143",
+    "name": "Zara Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0143.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 144,
+    "sku": "MA-0144",
+    "name": "Meera Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0144.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 145,
+    "sku": "MA-0145",
+    "name": "Aara Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0145.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 146,
+    "sku": "MA-0146",
+    "name": "Lamiya Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0146.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 147,
+    "sku": "MA-0147",
+    "name": "Kiran Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0147.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 148,
+    "sku": "MA-0148",
+    "name": "Saba Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0148.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 149,
+    "sku": "MA-0149",
+    "name": "Rania Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0149.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 150,
+    "sku": "MA-0150",
+    "name": "Hania Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0150.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 151,
+    "sku": "MA-0151",
+    "name": "Anaya Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0151.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 152,
+    "sku": "MA-0152",
+    "name": "Irama Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0152.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 153,
+    "sku": "MA-0153",
+    "name": "Samia Embroidered Suit",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0153.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 154,
+    "sku": "MA-0154",
+    "name": "Aleena Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0154.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 155,
+    "sku": "MA-0155",
+    "name": "Rida Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0155.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 156,
+    "sku": "MA-0156",
+    "name": "Emaan Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0156.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 157,
+    "sku": "MA-0157",
+    "name": "Jannat Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0157.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 158,
+    "sku": "MA-0158",
+    "name": "Komal Embroidered Suit",
+    "color": "Green",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0158.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 159,
+    "sku": "MA-0159",
+    "name": "Sana Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0159.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 160,
+    "sku": "MA-0160",
+    "name": "Mawra Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0160.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 161,
+    "sku": "MA-0161",
+    "name": "Tuba Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0161.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 162,
+    "sku": "MA-0162",
+    "name": "Ayeza Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0162.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 163,
+    "sku": "MA-0163",
+    "name": "Mahira Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0163.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 164,
+    "sku": "MA-0164",
+    "name": "Yumna Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0164.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 165,
+    "sku": "MA-0165",
+    "name": "Aina Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0165.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 166,
+    "sku": "MA-0166",
+    "name": "Esha Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0166.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 167,
+    "sku": "MA-0167",
+    "name": "Nida Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0167.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 168,
+    "sku": "MA-0168",
+    "name": "Fiza Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0168.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 169,
+    "sku": "MA-0169",
+    "name": "Natasha Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0169.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 170,
+    "sku": "MA-0170",
+    "name": "Alishba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0170.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 171,
+    "sku": "MA-0171",
+    "name": "Hina Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0171.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 172,
+    "sku": "MA-0172",
+    "name": "Sadia Embroidered Suit",
+    "color": "Green",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0172.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 173,
+    "sku": "MA-0173",
+    "name": "Aisha Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0173.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 174,
+    "sku": "MA-0174",
+    "name": "Bushra Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0174.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 175,
+    "sku": "MA-0175",
+    "name": "Rubina Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0175.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 176,
+    "sku": "MA-0176",
+    "name": "Farah Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0176.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 177,
+    "sku": "MA-0177",
+    "name": "Saira Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0177.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 178,
+    "sku": "MA-0178",
+    "name": "Naima Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0178.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 179,
+    "sku": "MA-0179",
+    "name": "Khadija Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0179.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 180,
+    "sku": "MA-0180",
+    "name": "Sumaiya Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0180.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 181,
+    "sku": "MA-0181",
+    "name": "Amna Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0181.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 182,
+    "sku": "MA-0182",
+    "name": "Maryam Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0182.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 183,
+    "sku": "MA-0183",
+    "name": "Iqra Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0183.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 184,
+    "sku": "MA-0184",
+    "name": "Rabia Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0184.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 185,
+    "sku": "MA-0185",
+    "name": "Areeba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0185.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 186,
+    "sku": "MA-0186",
+    "name": "Laiba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0186.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 187,
+    "sku": "MA-0187",
+    "name": "Mina Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0187.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 188,
+    "sku": "MA-0188",
+    "name": "Raea Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0188.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 189,
+    "sku": "MA-0189",
+    "name": "Hiba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0189.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 190,
+    "sku": "MA-0190",
+    "name": "Javeria Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0190.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 191,
+    "sku": "MA-0191",
+    "name": "Kainat Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0191.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 192,
+    "sku": "MA-0192",
+    "name": "Madiha Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0192.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 193,
+    "sku": "MA-0193",
+    "name": "Umama Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0193.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 194,
+    "sku": "MA-0194",
+    "name": "Wajiha Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0194.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 195,
+    "sku": "MA-0195",
+    "name": "Zoya Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0195.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 196,
+    "sku": "MA-0196",
+    "name": "Nayab Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0196.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 197,
+    "sku": "MA-0197",
+    "name": "Roshni Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0197.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 198,
+    "sku": "MA-0198",
+    "name": "Mishal Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0198.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 199,
+    "sku": "MA-0199",
+    "name": "Amina Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0199.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 200,
+    "sku": "MA-0200",
+    "name": "Hoor Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0200.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 201,
+    "sku": "MA-0201",
+    "name": "Gulfam Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0201.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 202,
+    "sku": "MA-0202",
+    "name": "Rabina Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0202.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 203,
+    "sku": "MA-0203",
+    "name": "Nabella Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0203.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 204,
+    "sku": "MA-0204",
+    "name": "Qurat Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0204.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 205,
+    "sku": "MA-0205",
+    "name": "Sibgha Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0205.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 206,
+    "sku": "MA-0206",
+    "name": "Tahmina Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0206.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 207,
+    "sku": "MA-0207",
+    "name": "Uzma Embroidered Suit",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0207.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 208,
+    "sku": "MA-0208",
+    "name": "Varda Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0208.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 209,
+    "sku": "MA-0209",
+    "name": "Warda Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0209.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 210,
+    "sku": "MA-0210",
+    "name": "Yasmeen Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0210.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 211,
+    "sku": "MA-0211",
+    "name": "Noor Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0211.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 212,
+    "sku": "MA-0212",
+    "name": "Ayesha Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0212.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 213,
+    "sku": "MA-0213",
+    "name": "Zara Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0213.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 214,
+    "sku": "MA-0214",
+    "name": "Meera Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0214.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 215,
+    "sku": "MA-0215",
+    "name": "Aara Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0215.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 216,
+    "sku": "MA-0216",
+    "name": "Lamiya Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0216.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 217,
+    "sku": "MA-0217",
+    "name": "Kiran Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0217.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 218,
+    "sku": "MA-0218",
+    "name": "Saba Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0218.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 219,
+    "sku": "MA-0219",
+    "name": "Rania Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0219.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 220,
+    "sku": "MA-0220",
+    "name": "Hania Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0220.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 221,
+    "sku": "MA-0221",
+    "name": "Anaya Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0221.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 222,
+    "sku": "MA-0222",
+    "name": "Irama Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0222.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 223,
+    "sku": "MA-0223",
+    "name": "Samia Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0223.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 224,
+    "sku": "MA-0224",
+    "name": "Aleena Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0224.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 225,
+    "sku": "MA-0225",
+    "name": "Rida Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0225.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 226,
+    "sku": "MA-0226",
+    "name": "Emaan Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0226.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 227,
+    "sku": "MA-0227",
+    "name": "Jannat Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0227.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 228,
+    "sku": "MA-0228",
+    "name": "Komal Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0228.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 229,
+    "sku": "MA-0229",
+    "name": "Sana Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0229.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 230,
+    "sku": "MA-0230",
+    "name": "Mawra Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0230.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 231,
+    "sku": "MA-0231",
+    "name": "Tuba Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0231.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 232,
+    "sku": "MA-0232",
+    "name": "Ayeza Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0232.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 233,
+    "sku": "MA-0233",
+    "name": "Mahira Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0233.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 234,
+    "sku": "MA-0234",
+    "name": "Yumna Embroidered Suit",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0234.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 235,
+    "sku": "MA-0235",
+    "name": "Aina Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0235.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 236,
+    "sku": "MA-0236",
+    "name": "Esha Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0236.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 237,
+    "sku": "MA-0237",
+    "name": "Nida Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0237.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 238,
+    "sku": "MA-0238",
+    "name": "Fiza Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0238.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 239,
+    "sku": "MA-0239",
+    "name": "Natasha Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0239.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 240,
+    "sku": "MA-0240",
+    "name": "Alishba Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0240.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 241,
+    "sku": "MA-0241",
+    "name": "Hina Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0241.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 242,
+    "sku": "MA-0242",
+    "name": "Sadia Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0242.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 243,
+    "sku": "MA-0243",
+    "name": "Aisha Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0243.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 244,
+    "sku": "MA-0244",
+    "name": "Bushra Embroidered Suit",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0244.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 245,
+    "sku": "MA-0245",
+    "name": "Rubina Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0245.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 246,
+    "sku": "MA-0246",
+    "name": "Farah Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0246.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 247,
+    "sku": "MA-0247",
+    "name": "Saira Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0247.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 248,
+    "sku": "MA-0248",
+    "name": "Naima Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0248.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 249,
+    "sku": "MA-0249",
+    "name": "Khadija Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0249.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 250,
+    "sku": "MA-0250",
+    "name": "Sumaiya Embroidered Suit",
+    "color": "Green",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0250.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 251,
+    "sku": "MA-0251",
+    "name": "Amna Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0251.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 252,
+    "sku": "MA-0252",
+    "name": "Maryam Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0252.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 253,
+    "sku": "MA-0253",
+    "name": "Iqra Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0253.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 254,
+    "sku": "MA-0254",
+    "name": "Rabia Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0254.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 255,
+    "sku": "MA-0255",
+    "name": "Areeba Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0255.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 256,
+    "sku": "MA-0256",
+    "name": "Laiba Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0256.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 257,
+    "sku": "MA-0257",
+    "name": "Mina Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0257.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 258,
+    "sku": "MA-0258",
+    "name": "Raea Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0258.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 259,
+    "sku": "MA-0259",
+    "name": "Hiba Embroidered Suit",
+    "color": "Purple",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0259.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 260,
+    "sku": "MA-0260",
+    "name": "Javeria Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0260.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 261,
+    "sku": "MA-0261",
+    "name": "Kainat Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0261.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 262,
+    "sku": "MA-0262",
+    "name": "Madiha Embroidered Suit",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0262.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 263,
+    "sku": "MA-0263",
+    "name": "Umama Embroidered Suit",
+    "color": "Grey",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0263.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 264,
+    "sku": "MA-0264",
+    "name": "Wajiha Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0264.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 265,
+    "sku": "MA-0265",
+    "name": "Zoya Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0265.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 266,
+    "sku": "MA-0266",
+    "name": "Nayab Embroidered Suit",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0266.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 267,
+    "sku": "MA-0267",
+    "name": "Roshni Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0267.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 268,
+    "sku": "MA-0268",
+    "name": "Mishal Embroidered Suit",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0268.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 269,
+    "sku": "MA-0269",
+    "name": "Amina Embroidered Suit",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0269.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 270,
+    "sku": "MA-0270",
+    "name": "Hoor Embroidered Suit",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0270.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 271,
+    "sku": "MA-0271",
+    "name": "Gulfam Embroidered Suit",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0271.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 272,
+    "sku": "MA-0272",
+    "name": "Rabina Embroidered Suit",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0272.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 273,
+    "sku": "MA-0273",
+    "name": "Nabella Embroidered Suit",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0273.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 274,
+    "sku": "MA-0274",
+    "name": "Qurat Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0274.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 275,
+    "sku": "MA-0275",
+    "name": "Sibgha Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0275.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 276,
+    "sku": "MA-0276",
+    "name": "Tahmina Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0276.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 277,
+    "sku": "MA-0277",
+    "name": "Uzma Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0277.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 278,
+    "sku": "MA-0278",
+    "name": "Varda Printed Suit",
+    "color": "Pink",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0278.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 279,
+    "sku": "MA-0279",
+    "name": "Warda Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0279.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 280,
+    "sku": "MA-0280",
+    "name": "Yasmeen Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0280.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 281,
+    "sku": "MA-0281",
+    "name": "Noor Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0281.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 282,
+    "sku": "MA-0282",
+    "name": "Ayesha Printed Suit",
+    "color": "Pink",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0282.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 283,
+    "sku": "MA-0283",
+    "name": "Zara Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0283.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 284,
+    "sku": "MA-0284",
+    "name": "Meera Printed Suit",
+    "color": "Black",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0284.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 285,
+    "sku": "MA-0285",
+    "name": "Aara Printed Suit",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0285.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 286,
+    "sku": "MA-0286",
+    "name": "Lamiya Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0286.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 287,
+    "sku": "MA-0287",
+    "name": "Kiran Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0287.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 288,
+    "sku": "MA-0288",
+    "name": "Saba Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0288.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 289,
+    "sku": "MA-0289",
+    "name": "Rania Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0289.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 290,
+    "sku": "MA-0290",
+    "name": "Hania Printed Suit",
+    "color": "Pink",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0290.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 291,
+    "sku": "MA-0291",
+    "name": "Anaya Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0291.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 292,
+    "sku": "MA-0292",
+    "name": "Irama Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0292.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 293,
+    "sku": "MA-0293",
+    "name": "Samia Printed Suit",
+    "color": "Black",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0293.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 294,
+    "sku": "MA-0294",
+    "name": "Aleena Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0294.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 295,
+    "sku": "MA-0295",
+    "name": "Rida Printed Suit",
+    "color": "Black",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0295.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 296,
+    "sku": "MA-0296",
+    "name": "Emaan Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0296.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 297,
+    "sku": "MA-0297",
+    "name": "Jannat Printed Suit",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0297.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 298,
+    "sku": "MA-0298",
+    "name": "Komal Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0298.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 299,
+    "sku": "MA-0299",
+    "name": "Sana Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0299.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 300,
+    "sku": "MA-0300",
+    "name": "Mawra Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0300.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 301,
+    "sku": "MA-0301",
+    "name": "Tuba Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0301.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 302,
+    "sku": "MA-0302",
+    "name": "Ayeza Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0302.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 303,
+    "sku": "MA-0303",
+    "name": "Mahira Printed Suit",
+    "color": "Yellow",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0303.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 304,
+    "sku": "MA-0304",
+    "name": "Yumna Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0304.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 305,
+    "sku": "MA-0305",
+    "name": "Aina Printed Suit",
+    "color": "Black",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0305.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 306,
+    "sku": "MA-0306",
+    "name": "Esha Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0306.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 307,
+    "sku": "MA-0307",
+    "name": "Nida Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0307.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 308,
+    "sku": "MA-0308",
+    "name": "Fiza Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0308.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 309,
+    "sku": "MA-0309",
+    "name": "Natasha Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0309.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 310,
+    "sku": "MA-0310",
+    "name": "Alishba Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0310.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 311,
+    "sku": "MA-0311",
+    "name": "Hina Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0311.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 312,
+    "sku": "MA-0312",
+    "name": "Sadia Printed Suit",
+    "color": "Mustard",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0312.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 313,
+    "sku": "MA-0313",
+    "name": "Aisha Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0313.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 314,
+    "sku": "MA-0314",
+    "name": "Bushra Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0314.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 315,
+    "sku": "MA-0315",
+    "name": "Rubina Printed Suit",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0315.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 316,
+    "sku": "MA-0316",
+    "name": "Farah Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0316.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 317,
+    "sku": "MA-0317",
+    "name": "Saira Printed Suit",
+    "color": "Yellow",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0317.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 318,
+    "sku": "MA-0318",
+    "name": "Naima Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0318.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 319,
+    "sku": "MA-0319",
+    "name": "Khadija Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0319.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 320,
+    "sku": "MA-0320",
+    "name": "Sumaiya Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0320.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 321,
+    "sku": "MA-0321",
+    "name": "Amna Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0321.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 322,
+    "sku": "MA-0322",
+    "name": "Maryam Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0322.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 323,
+    "sku": "MA-0323",
+    "name": "Iqra Printed Suit",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0323.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 324,
+    "sku": "MA-0324",
+    "name": "Rabia Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0324.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 325,
+    "sku": "MA-0325",
+    "name": "Areeba Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0325.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 326,
+    "sku": "MA-0326",
+    "name": "Laiba Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0326.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 327,
+    "sku": "MA-0327",
+    "name": "Mina Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0327.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 328,
+    "sku": "MA-0328",
+    "name": "Raea Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0328.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 329,
+    "sku": "MA-0329",
+    "name": "Hiba Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0329.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 330,
+    "sku": "MA-0330",
+    "name": "Javeria Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0330.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 331,
+    "sku": "MA-0331",
+    "name": "Kainat Printed Suit",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0331.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 332,
+    "sku": "MA-0332",
+    "name": "Madiha Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0332.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 333,
+    "sku": "MA-0333",
+    "name": "Umama Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0333.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 334,
+    "sku": "MA-0334",
+    "name": "Wajiha Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0334.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 335,
+    "sku": "MA-0335",
+    "name": "Zoya Printed Suit",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0335.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 336,
+    "sku": "MA-0336",
+    "name": "Nayab Printed Suit",
+    "color": "Pink",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0336.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 337,
+    "sku": "MA-0337",
+    "name": "Roshni Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0337.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 338,
+    "sku": "MA-0338",
+    "name": "Mishal Printed Suit",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0338.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 339,
+    "sku": "MA-0339",
+    "name": "Amina Printed Suit",
+    "color": "Yellow",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0339.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 340,
+    "sku": "MA-0340",
+    "name": "Hoor Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0340.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 341,
+    "sku": "MA-0341",
+    "name": "Gulfam Printed Suit",
+    "color": "Pink",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0341.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 342,
+    "sku": "MA-0342",
+    "name": "Rabina Printed Suit",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0342.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 343,
+    "sku": "MA-0343",
+    "name": "Nabella Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0343.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 344,
+    "sku": "MA-0344",
+    "name": "Qurat Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0344.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 345,
+    "sku": "MA-0345",
+    "name": "Sibgha Printed Suit",
+    "color": "Mustard",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0345.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 346,
+    "sku": "MA-0346",
+    "name": "Tahmina Printed Suit",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0346.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 347,
+    "sku": "MA-0347",
+    "name": "Uzma Printed Suit",
+    "color": "Mustard",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0347.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 348,
+    "sku": "MA-0348",
+    "name": "Varda Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0348.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 349,
+    "sku": "MA-0349",
+    "name": "Warda Printed Suit",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0349.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 350,
+    "sku": "MA-0350",
+    "name": "Yasmeen Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0350.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 351,
+    "sku": "MA-0351",
+    "name": "Noor Lawn 3-Piece",
+    "color": "Teal",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0351.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 352,
+    "sku": "MA-0352",
+    "name": "Ayesha Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0352.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 353,
+    "sku": "MA-0353",
+    "name": "Zara Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0353.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 354,
+    "sku": "MA-0354",
+    "name": "Meera Lawn 3-Piece",
+    "color": "Teal",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0354.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 355,
+    "sku": "MA-0355",
+    "name": "Aara Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0355.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 356,
+    "sku": "MA-0356",
+    "name": "Lamiya Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0356.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 357,
+    "sku": "MA-0357",
+    "name": "Kiran Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0357.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 358,
+    "sku": "MA-0358",
+    "name": "Saba Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0358.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 359,
+    "sku": "MA-0359",
+    "name": "Rania Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0359.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 360,
+    "sku": "MA-0360",
+    "name": "Hania Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0360.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 361,
+    "sku": "MA-0361",
+    "name": "Anaya Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0361.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 362,
+    "sku": "MA-0362",
+    "name": "Irama Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0362.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 363,
+    "sku": "MA-0363",
+    "name": "Samia Lawn 3-Piece",
+    "color": "Orange",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0363.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 364,
+    "sku": "MA-0364",
+    "name": "Aleena Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0364.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 365,
+    "sku": "MA-0365",
+    "name": "Rida Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0365.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 366,
+    "sku": "MA-0366",
+    "name": "Emaan Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0366.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 367,
+    "sku": "MA-0367",
+    "name": "Jannat Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0367.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 368,
+    "sku": "MA-0368",
+    "name": "Komal Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0368.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 369,
+    "sku": "MA-0369",
+    "name": "Sana Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0369.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 370,
+    "sku": "MA-0370",
+    "name": "Mawra Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0370.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 371,
+    "sku": "MA-0371",
+    "name": "Tuba Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0371.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 372,
+    "sku": "MA-0372",
+    "name": "Ayeza Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0372.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 373,
+    "sku": "MA-0373",
+    "name": "Mahira Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0373.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 374,
+    "sku": "MA-0374",
+    "name": "Yumna Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0374.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 375,
+    "sku": "MA-0375",
+    "name": "Aina Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0375.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 376,
+    "sku": "MA-0376",
+    "name": "Esha Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0376.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 377,
+    "sku": "MA-0377",
+    "name": "Nida Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0377.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 378,
+    "sku": "MA-0378",
+    "name": "Fiza Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0378.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 379,
+    "sku": "MA-0379",
+    "name": "Natasha Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0379.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 380,
+    "sku": "MA-0380",
+    "name": "Alishba Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0380.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 381,
+    "sku": "MA-0381",
+    "name": "Hina Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0381.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 382,
+    "sku": "MA-0382",
+    "name": "Sadia Lawn 3-Piece",
+    "color": "Yellow",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0382.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 383,
+    "sku": "MA-0383",
+    "name": "Aisha Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0383.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 384,
+    "sku": "MA-0384",
+    "name": "Bushra Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0384.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 385,
+    "sku": "MA-0385",
+    "name": "Rubina Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0385.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 386,
+    "sku": "MA-0386",
+    "name": "Farah Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0386.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 387,
+    "sku": "MA-0387",
+    "name": "Saira Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0387.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 388,
+    "sku": "MA-0388",
+    "name": "Naima Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0388.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 389,
+    "sku": "MA-0389",
+    "name": "Khadija Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0389.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 390,
+    "sku": "MA-0390",
+    "name": "Sumaiya Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0390.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 391,
+    "sku": "MA-0391",
+    "name": "Amna Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0391.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 392,
+    "sku": "MA-0392",
+    "name": "Maryam Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0392.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 393,
+    "sku": "MA-0393",
+    "name": "Iqra Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0393.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 394,
+    "sku": "MA-0394",
+    "name": "Rabia Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0394.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 395,
+    "sku": "MA-0395",
+    "name": "Areeba Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0395.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 396,
+    "sku": "MA-0396",
+    "name": "Laiba Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0396.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 397,
+    "sku": "MA-0397",
+    "name": "Mina Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0397.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 398,
+    "sku": "MA-0398",
+    "name": "Raea Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0398.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 399,
+    "sku": "MA-0399",
+    "name": "Hiba Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0399.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 400,
+    "sku": "MA-0400",
+    "name": "Javeria Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0400.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 401,
+    "sku": "MA-0401",
+    "name": "Kainat Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0401.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 402,
+    "sku": "MA-0402",
+    "name": "Madiha Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0402.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 403,
+    "sku": "MA-0403",
+    "name": "Umama Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0403.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 404,
+    "sku": "MA-0404",
+    "name": "Wajiha Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0404.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 405,
+    "sku": "MA-0405",
+    "name": "Zoya Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0405.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 406,
+    "sku": "MA-0406",
+    "name": "Nayab Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0406.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 407,
+    "sku": "MA-0407",
+    "name": "Roshni Lawn 3-Piece",
+    "color": "Yellow",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0407.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 408,
+    "sku": "MA-0408",
+    "name": "Mishal Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0408.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 409,
+    "sku": "MA-0409",
+    "name": "Amina Lawn 3-Piece",
+    "color": "Mustard",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0409.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 410,
+    "sku": "MA-0410",
+    "name": "Hoor Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0410.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 411,
+    "sku": "MA-0411",
+    "name": "Gulfam Lawn 3-Piece",
+    "color": "Yellow",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0411.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 412,
+    "sku": "MA-0412",
+    "name": "Rabina Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0412.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 413,
+    "sku": "MA-0413",
+    "name": "Nabella Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0413.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 414,
+    "sku": "MA-0414",
+    "name": "Qurat Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0414.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 415,
+    "sku": "MA-0415",
+    "name": "Sibgha Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0415.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 416,
+    "sku": "MA-0416",
+    "name": "Tahmina Lawn 3-Piece",
+    "color": "Maroon",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0416.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 417,
+    "sku": "MA-0417",
+    "name": "Uzma Lawn 3-Piece",
+    "color": "Green",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0417.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 418,
+    "sku": "MA-0418",
+    "name": "Varda Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0418.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 419,
+    "sku": "MA-0419",
+    "name": "Warda Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0419.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 420,
+    "sku": "MA-0420",
+    "name": "Yasmeen Lawn 3-Piece",
+    "color": "Green",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0420.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 421,
+    "sku": "MA-0421",
+    "name": "Noor Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0421.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 422,
+    "sku": "MA-0422",
+    "name": "Ayesha Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0422.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 423,
+    "sku": "MA-0423",
+    "name": "Zara Lawn 3-Piece",
+    "color": "Green",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0423.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 424,
+    "sku": "MA-0424",
+    "name": "Meera Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0424.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 425,
+    "sku": "MA-0425",
+    "name": "Aara Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0425.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 426,
+    "sku": "MA-0426",
+    "name": "Lamiya Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0426.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 427,
+    "sku": "MA-0427",
+    "name": "Kiran Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0427.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 428,
+    "sku": "MA-0428",
+    "name": "Saba Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0428.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 429,
+    "sku": "MA-0429",
+    "name": "Rania Lawn 3-Piece",
+    "color": "Orange",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0429.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 430,
+    "sku": "MA-0430",
+    "name": "Hania Lawn 3-Piece",
+    "color": "Pink",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0430.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 431,
+    "sku": "MA-0431",
+    "name": "Anaya Lawn 3-Piece",
+    "color": "Grey",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0431.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 432,
+    "sku": "MA-0432",
+    "name": "Irama Lawn 3-Piece",
+    "color": "Grey",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0432.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 433,
+    "sku": "MA-0433",
+    "name": "Samia Lawn 3-Piece",
+    "color": "Yellow",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0433.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 434,
+    "sku": "MA-0434",
+    "name": "Aleena Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0434.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 435,
+    "sku": "MA-0435",
+    "name": "Rida Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0435.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 436,
+    "sku": "MA-0436",
+    "name": "Emaan Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0436.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 437,
+    "sku": "MA-0437",
+    "name": "Jannat Lawn 3-Piece",
+    "color": "Grey",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0437.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 438,
+    "sku": "MA-0438",
+    "name": "Komal Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0438.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 439,
+    "sku": "MA-0439",
+    "name": "Sana Lawn 3-Piece",
+    "color": "Grey",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0439.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 440,
+    "sku": "MA-0440",
+    "name": "Mawra Lawn 3-Piece",
+    "color": "Yellow",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0440.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 441,
+    "sku": "MA-0441",
+    "name": "Tuba Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0441.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 442,
+    "sku": "MA-0442",
+    "name": "Ayeza Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0442.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 443,
+    "sku": "MA-0443",
+    "name": "Mahira Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0443.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 444,
+    "sku": "MA-0444",
+    "name": "Yumna Lawn 3-Piece",
+    "color": "Beige",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0444.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 445,
+    "sku": "MA-0445",
+    "name": "Aina Lawn 3-Piece",
+    "color": "Green",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0445.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 446,
+    "sku": "MA-0446",
+    "name": "Esha Lawn 3-Piece",
+    "color": "Teal",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0446.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 447,
+    "sku": "MA-0447",
+    "name": "Nida Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0447.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 448,
+    "sku": "MA-0448",
+    "name": "Fiza Lawn 3-Piece",
+    "color": "Red",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0448.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 449,
+    "sku": "MA-0449",
+    "name": "Natasha Lawn 3-Piece",
+    "color": "Black",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0449.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 450,
+    "sku": "MA-0450",
+    "name": "Alishba Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0450.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 451,
+    "sku": "MA-0451",
+    "name": "Hina Lawn 3-Piece",
+    "color": "Blue",
+    "design": "Lawn",
+    "image": "/images/mineen-arts-0451.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 452,
+    "sku": "MA-0452",
+    "name": "Sadia Embroidered Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0452.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 453,
+    "sku": "MA-0453",
+    "name": "Aisha Embroidered Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0453.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 454,
+    "sku": "MA-0454",
+    "name": "Bushra Embroidered Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0454.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 455,
+    "sku": "MA-0455",
+    "name": "Rubina Embroidered Fabric",
+    "color": "Red",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0455.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 456,
+    "sku": "MA-0456",
+    "name": "Farah Embroidered Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0456.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 457,
+    "sku": "MA-0457",
+    "name": "Saira Embroidered Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0457.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 458,
+    "sku": "MA-0458",
+    "name": "Naima Embroidered Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0458.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 459,
+    "sku": "MA-0459",
+    "name": "Khadija Embroidered Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0459.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 460,
+    "sku": "MA-0460",
+    "name": "Sumaiya Embroidered Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0460.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 461,
+    "sku": "MA-0461",
+    "name": "Amna Embroidered Fabric",
+    "color": "Orange",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0461.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 462,
+    "sku": "MA-0462",
+    "name": "Maryam Embroidered Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0462.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 463,
+    "sku": "MA-0463",
+    "name": "Iqra Embroidered Fabric",
+    "color": "Purple",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0463.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 464,
+    "sku": "MA-0464",
+    "name": "Rabia Embroidered Fabric",
+    "color": "Green",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0464.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 465,
+    "sku": "MA-0465",
+    "name": "Areeba Embroidered Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0465.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 466,
+    "sku": "MA-0466",
+    "name": "Laiba Embroidered Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0466.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 467,
+    "sku": "MA-0467",
+    "name": "Mina Embroidered Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0467.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 468,
+    "sku": "MA-0468",
+    "name": "Raea Embroidered Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0468.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 469,
+    "sku": "MA-0469",
+    "name": "Hiba Embroidered Fabric",
+    "color": "Red",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0469.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 470,
+    "sku": "MA-0470",
+    "name": "Javeria Embroidered Fabric",
+    "color": "Red",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0470.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 471,
+    "sku": "MA-0471",
+    "name": "Kainat Embroidered Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0471.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 472,
+    "sku": "MA-0472",
+    "name": "Madiha Embroidered Fabric",
+    "color": "Red",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0472.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 473,
+    "sku": "MA-0473",
+    "name": "Umama Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0473.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 474,
+    "sku": "MA-0474",
+    "name": "Wajiha Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0474.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 475,
+    "sku": "MA-0475",
+    "name": "Zoya Embroidered 3-Piece",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0475.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 476,
+    "sku": "MA-0476",
+    "name": "Nayab Embroidered 3-Piece",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0476.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 477,
+    "sku": "MA-0477",
+    "name": "Roshni Embroidered 3-Piece",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0477.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 478,
+    "sku": "MA-0478",
+    "name": "Mishal Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0478.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 479,
+    "sku": "MA-0479",
+    "name": "Amina Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0479.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 480,
+    "sku": "MA-0480",
+    "name": "Hoor Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0480.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 481,
+    "sku": "MA-0481",
+    "name": "Gulfam Embroidered 3-Piece",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0481.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 482,
+    "sku": "MA-0482",
+    "name": "Rabina Embroidered 3-Piece",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0482.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 483,
+    "sku": "MA-0483",
+    "name": "Nabella Embroidered 3-Piece",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0483.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 484,
+    "sku": "MA-0484",
+    "name": "Qurat Embroidered 3-Piece",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0484.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 485,
+    "sku": "MA-0485",
+    "name": "Sibgha Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0485.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 486,
+    "sku": "MA-0486",
+    "name": "Tahmina Embroidered 3-Piece",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0486.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 487,
+    "sku": "MA-0487",
+    "name": "Uzma Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0487.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 488,
+    "sku": "MA-0488",
+    "name": "Varda Embroidered 3-Piece",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0488.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 489,
+    "sku": "MA-0489",
+    "name": "Warda Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0489.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 490,
+    "sku": "MA-0490",
+    "name": "Yasmeen Embroidered 3-Piece",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0490.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 491,
+    "sku": "MA-0491",
+    "name": "Noor Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0491.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 492,
+    "sku": "MA-0492",
+    "name": "Ayesha Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0492.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 493,
+    "sku": "MA-0493",
+    "name": "Zara Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0493.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 494,
+    "sku": "MA-0494",
+    "name": "Meera Embroidered 3-Piece",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0494.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 495,
+    "sku": "MA-0495",
+    "name": "Aara Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0495.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 496,
+    "sku": "MA-0496",
+    "name": "Lamiya Embroidered 3-Piece",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0496.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 497,
+    "sku": "MA-0497",
+    "name": "Kiran Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0497.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 498,
+    "sku": "MA-0498",
+    "name": "Saba Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0498.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 499,
+    "sku": "MA-0499",
+    "name": "Rania Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0499.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 500,
+    "sku": "MA-0500",
+    "name": "Hania Embroidered 3-Piece",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0500.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 501,
+    "sku": "MA-0501",
+    "name": "Anaya Embroidered 3-Piece",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0501.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 502,
+    "sku": "MA-0502",
+    "name": "Irama Embroidered 3-Piece",
+    "color": "Yellow",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0502.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 503,
+    "sku": "MA-0503",
+    "name": "Samia Embroidered 3-Piece",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0503.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 504,
+    "sku": "MA-0504",
+    "name": "Aleena Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0504.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 505,
+    "sku": "MA-0505",
+    "name": "Rida Embroidered 3-Piece",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0505.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 506,
+    "sku": "MA-0506",
+    "name": "Emaan Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0506.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 507,
+    "sku": "MA-0507",
+    "name": "Jannat Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0507.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 508,
+    "sku": "MA-0508",
+    "name": "Komal Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0508.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 509,
+    "sku": "MA-0509",
+    "name": "Sana Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0509.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 510,
+    "sku": "MA-0510",
+    "name": "Mawra Embroidered 3-Piece",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0510.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 511,
+    "sku": "MA-0511",
+    "name": "Tuba Embroidered 3-Piece",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0511.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 512,
+    "sku": "MA-0512",
+    "name": "Ayeza Embroidered 3-Piece",
+    "color": "Black",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0512.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 513,
+    "sku": "MA-0513",
+    "name": "Mahira Embroidered 3-Piece",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0513.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 514,
+    "sku": "MA-0514",
+    "name": "Yumna Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0514.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 515,
+    "sku": "MA-0515",
+    "name": "Aina Embroidered 3-Piece",
+    "color": "Blue",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0515.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 516,
+    "sku": "MA-0516",
+    "name": "Esha Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0516.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 517,
+    "sku": "MA-0517",
+    "name": "Nida Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0517.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 518,
+    "sku": "MA-0518",
+    "name": "Fiza Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0518.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 519,
+    "sku": "MA-0519",
+    "name": "Natasha Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0519.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 520,
+    "sku": "MA-0520",
+    "name": "Alishba Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0520.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 521,
+    "sku": "MA-0521",
+    "name": "Hina Embroidered 3-Piece",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0521.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 522,
+    "sku": "MA-0522",
+    "name": "Sadia Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0522.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 523,
+    "sku": "MA-0523",
+    "name": "Aisha Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0523.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 524,
+    "sku": "MA-0524",
+    "name": "Bushra Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0524.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 525,
+    "sku": "MA-0525",
+    "name": "Rubina Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0525.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 526,
+    "sku": "MA-0526",
+    "name": "Farah Embroidered 3-Piece",
+    "color": "Orange",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0526.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 527,
+    "sku": "MA-0527",
+    "name": "Saira Embroidered 3-Piece",
+    "color": "Mustard",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0527.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 528,
+    "sku": "MA-0528",
+    "name": "Naima Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0528.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 529,
+    "sku": "MA-0529",
+    "name": "Khadija Embroidered 3-Piece",
+    "color": "Teal",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0529.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 530,
+    "sku": "MA-0530",
+    "name": "Sumaiya Embroidered 3-Piece",
+    "color": "Pink",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0530.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 531,
+    "sku": "MA-0531",
+    "name": "Amna Embroidered 3-Piece",
+    "color": "Maroon",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0531.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 532,
+    "sku": "MA-0532",
+    "name": "Maryam Embroidered 3-Piece",
+    "color": "Beige",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0532.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 533,
+    "sku": "MA-0533",
+    "name": "Iqra Embroidered 3-Piece",
+    "color": "Red",
+    "design": "Embroidered",
+    "image": "/images/mineen-arts-0533.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 534,
+    "sku": "MA-0534",
+    "name": "Rabia Festive Suit",
+    "color": "Orange",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0534.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 535,
+    "sku": "MA-0535",
+    "name": "Areeba Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0535.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 536,
+    "sku": "MA-0536",
+    "name": "Laiba Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0536.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 537,
+    "sku": "MA-0537",
+    "name": "Mina Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0537.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 538,
+    "sku": "MA-0538",
+    "name": "Raea Festive Suit",
+    "color": "Grey",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0538.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 539,
+    "sku": "MA-0539",
+    "name": "Hiba Festive Suit",
+    "color": "Black",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0539.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 540,
+    "sku": "MA-0540",
+    "name": "Javeria Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0540.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 541,
+    "sku": "MA-0541",
+    "name": "Kainat Festive Suit",
+    "color": "Blue",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0541.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 542,
+    "sku": "MA-0542",
+    "name": "Madiha Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0542.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 543,
+    "sku": "MA-0543",
+    "name": "Umama Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0543.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 544,
+    "sku": "MA-0544",
+    "name": "Wajiha Festive Suit",
+    "color": "Maroon",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0544.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 545,
+    "sku": "MA-0545",
+    "name": "Zoya Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0545.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 546,
+    "sku": "MA-0546",
+    "name": "Nayab Festive Suit",
+    "color": "Orange",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0546.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 547,
+    "sku": "MA-0547",
+    "name": "Roshni Festive Suit",
+    "color": "Blue",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0547.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 548,
+    "sku": "MA-0548",
+    "name": "Mishal Festive Suit",
+    "color": "Red",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0548.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 549,
+    "sku": "MA-0549",
+    "name": "Amina Festive Suit",
+    "color": "Maroon",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0549.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 550,
+    "sku": "MA-0550",
+    "name": "Hoor Festive Suit",
+    "color": "Maroon",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0550.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 551,
+    "sku": "MA-0551",
+    "name": "Gulfam Festive Suit",
+    "color": "Grey",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0551.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 552,
+    "sku": "MA-0552",
+    "name": "Rabina Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0552.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 553,
+    "sku": "MA-0553",
+    "name": "Nabella Festive Suit",
+    "color": "Blue",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0553.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 554,
+    "sku": "MA-0554",
+    "name": "Qurat Festive Suit",
+    "color": "Red",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0554.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 555,
+    "sku": "MA-0555",
+    "name": "Sibgha Festive Suit",
+    "color": "Blue",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0555.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 556,
+    "sku": "MA-0556",
+    "name": "Tahmina Festive Suit",
+    "color": "Orange",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0556.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 557,
+    "sku": "MA-0557",
+    "name": "Uzma Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0557.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 558,
+    "sku": "MA-0558",
+    "name": "Varda Festive Suit",
+    "color": "Black",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0558.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 559,
+    "sku": "MA-0559",
+    "name": "Warda Festive Suit",
+    "color": "Beige",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0559.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 560,
+    "sku": "MA-0560",
+    "name": "Yasmeen Festive Suit",
+    "color": "Red",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0560.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 561,
+    "sku": "MA-0561",
+    "name": "Noor Festive Suit",
+    "color": "Yellow",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0561.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 562,
+    "sku": "MA-0562",
+    "name": "Ayesha Festive Suit",
+    "color": "Maroon",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0562.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 563,
+    "sku": "MA-0563",
+    "name": "Zara Festive Suit",
+    "color": "Blue",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0563.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 564,
+    "sku": "MA-0564",
+    "name": "Meera Festive Suit",
+    "color": "Orange",
+    "design": "Festive",
+    "image": "/images/mineen-arts-0564.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 565,
+    "sku": "MA-0565",
+    "name": "Aara Daily Wear Suit",
+    "color": "Teal",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0565.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 566,
+    "sku": "MA-0566",
+    "name": "Lamiya Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0566.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 567,
+    "sku": "MA-0567",
+    "name": "Kiran Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0567.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 568,
+    "sku": "MA-0568",
+    "name": "Saba Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0568.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 569,
+    "sku": "MA-0569",
+    "name": "Rania Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0569.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 570,
+    "sku": "MA-0570",
+    "name": "Hania Daily Wear Suit",
+    "color": "Grey",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0570.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 571,
+    "sku": "MA-0571",
+    "name": "Anaya Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0571.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 572,
+    "sku": "MA-0572",
+    "name": "Irama Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0572.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 573,
+    "sku": "MA-0573",
+    "name": "Samia Daily Wear Suit",
+    "color": "Grey",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0573.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 574,
+    "sku": "MA-0574",
+    "name": "Aleena Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0574.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 575,
+    "sku": "MA-0575",
+    "name": "Rida Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0575.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 576,
+    "sku": "MA-0576",
+    "name": "Emaan Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0576.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 577,
+    "sku": "MA-0577",
+    "name": "Jannat Daily Wear Suit",
+    "color": "Mustard",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0577.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 578,
+    "sku": "MA-0578",
+    "name": "Komal Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0578.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 579,
+    "sku": "MA-0579",
+    "name": "Sana Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0579.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 580,
+    "sku": "MA-0580",
+    "name": "Mawra Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0580.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 581,
+    "sku": "MA-0581",
+    "name": "Tuba Daily Wear Suit",
+    "color": "Grey",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0581.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 582,
+    "sku": "MA-0582",
+    "name": "Ayeza Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0582.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 583,
+    "sku": "MA-0583",
+    "name": "Mahira Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0583.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 584,
+    "sku": "MA-0584",
+    "name": "Yumna Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0584.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 585,
+    "sku": "MA-0585",
+    "name": "Aina Daily Wear Suit",
+    "color": "Red",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0585.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 586,
+    "sku": "MA-0586",
+    "name": "Esha Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0586.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 587,
+    "sku": "MA-0587",
+    "name": "Nida Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0587.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 588,
+    "sku": "MA-0588",
+    "name": "Fiza Daily Wear Suit",
+    "color": "Teal",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0588.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 589,
+    "sku": "MA-0589",
+    "name": "Natasha Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0589.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 590,
+    "sku": "MA-0590",
+    "name": "Alishba Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0590.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 591,
+    "sku": "MA-0591",
+    "name": "Hina Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0591.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 592,
+    "sku": "MA-0592",
+    "name": "Sadia Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0592.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 593,
+    "sku": "MA-0593",
+    "name": "Aisha Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0593.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 594,
+    "sku": "MA-0594",
+    "name": "Bushra Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0594.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 595,
+    "sku": "MA-0595",
+    "name": "Rubina Daily Wear Suit",
+    "color": "Teal",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0595.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 596,
+    "sku": "MA-0596",
+    "name": "Farah Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0596.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 597,
+    "sku": "MA-0597",
+    "name": "Saira Daily Wear Suit",
+    "color": "Yellow",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0597.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 598,
+    "sku": "MA-0598",
+    "name": "Naima Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0598.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 599,
+    "sku": "MA-0599",
+    "name": "Khadija Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0599.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 600,
+    "sku": "MA-0600",
+    "name": "Sumaiya Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0600.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 601,
+    "sku": "MA-0601",
+    "name": "Amna Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0601.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 602,
+    "sku": "MA-0602",
+    "name": "Maryam Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0602.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 603,
+    "sku": "MA-0603",
+    "name": "Iqra Daily Wear Suit",
+    "color": "Mustard",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0603.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 604,
+    "sku": "MA-0604",
+    "name": "Rabia Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0604.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 605,
+    "sku": "MA-0605",
+    "name": "Areeba Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0605.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 606,
+    "sku": "MA-0606",
+    "name": "Laiba Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0606.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 607,
+    "sku": "MA-0607",
+    "name": "Mina Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0607.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 608,
+    "sku": "MA-0608",
+    "name": "Raea Daily Wear Suit",
+    "color": "Mustard",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0608.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 609,
+    "sku": "MA-0609",
+    "name": "Hiba Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0609.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 610,
+    "sku": "MA-0610",
+    "name": "Javeria Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0610.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 611,
+    "sku": "MA-0611",
+    "name": "Kainat Daily Wear Suit",
+    "color": "Mustard",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0611.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 612,
+    "sku": "MA-0612",
+    "name": "Madiha Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0612.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 613,
+    "sku": "MA-0613",
+    "name": "Umama Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0613.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 614,
+    "sku": "MA-0614",
+    "name": "Wajiha Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0614.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 615,
+    "sku": "MA-0615",
+    "name": "Zoya Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0615.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 616,
+    "sku": "MA-0616",
+    "name": "Nayab Daily Wear Suit",
+    "color": "Beige",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0616.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 617,
+    "sku": "MA-0617",
+    "name": "Roshni Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0617.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 618,
+    "sku": "MA-0618",
+    "name": "Mishal Daily Wear Suit",
+    "color": "Red",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0618.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 619,
+    "sku": "MA-0619",
+    "name": "Amina Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0619.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 620,
+    "sku": "MA-0620",
+    "name": "Hoor Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0620.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 621,
+    "sku": "MA-0621",
+    "name": "Gulfam Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0621.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 622,
+    "sku": "MA-0622",
+    "name": "Rabina Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0622.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 623,
+    "sku": "MA-0623",
+    "name": "Nabella Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0623.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 624,
+    "sku": "MA-0624",
+    "name": "Qurat Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0624.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 625,
+    "sku": "MA-0625",
+    "name": "Sibgha Daily Wear Suit",
+    "color": "Pink",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0625.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 626,
+    "sku": "MA-0626",
+    "name": "Tahmina Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0626.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 627,
+    "sku": "MA-0627",
+    "name": "Uzma Daily Wear Suit",
+    "color": "Blue",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0627.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 628,
+    "sku": "MA-0628",
+    "name": "Varda Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0628.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 629,
+    "sku": "MA-0629",
+    "name": "Warda Daily Wear Suit",
+    "color": "Maroon",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0629.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 630,
+    "sku": "MA-0630",
+    "name": "Yasmeen Daily Wear Suit",
+    "color": "Orange",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0630.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 631,
+    "sku": "MA-0631",
+    "name": "Noor Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0631.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 632,
+    "sku": "MA-0632",
+    "name": "Ayesha Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0632.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 633,
+    "sku": "MA-0633",
+    "name": "Zara Daily Wear Suit",
+    "color": "Black",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0633.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 634,
+    "sku": "MA-0634",
+    "name": "Meera Daily Wear Suit",
+    "color": "Red",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0634.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 635,
+    "sku": "MA-0635",
+    "name": "Aara Daily Wear Suit",
+    "color": "Yellow",
+    "design": "Daily Wear",
+    "image": "/images/mineen-arts-0635.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 636,
+    "sku": "MA-0636",
+    "name": "Lamiya Printed 3-Piece",
+    "color": "Yellow",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0636.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 637,
+    "sku": "MA-0637",
+    "name": "Kiran Printed 3-Piece",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0637.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 638,
+    "sku": "MA-0638",
+    "name": "Saba Printed 3-Piece",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0638.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 639,
+    "sku": "MA-0639",
+    "name": "Rania Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0639.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 640,
+    "sku": "MA-0640",
+    "name": "Hania Printed 3-Piece",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0640.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 641,
+    "sku": "MA-0641",
+    "name": "Anaya Printed 3-Piece",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0641.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 642,
+    "sku": "MA-0642",
+    "name": "Irama Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0642.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 643,
+    "sku": "MA-0643",
+    "name": "Samia Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0643.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 644,
+    "sku": "MA-0644",
+    "name": "Aleena Printed 3-Piece",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0644.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 645,
+    "sku": "MA-0645",
+    "name": "Rida Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0645.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 646,
+    "sku": "MA-0646",
+    "name": "Emaan Printed 3-Piece",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0646.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 647,
+    "sku": "MA-0647",
+    "name": "Jannat Printed 3-Piece",
+    "color": "Red",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0647.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 648,
+    "sku": "MA-0648",
+    "name": "Komal Printed 3-Piece",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0648.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 649,
+    "sku": "MA-0649",
+    "name": "Sana Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0649.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 650,
+    "sku": "MA-0650",
+    "name": "Mawra Printed 3-Piece",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0650.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 651,
+    "sku": "MA-0651",
+    "name": "Tuba Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0651.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 652,
+    "sku": "MA-0652",
+    "name": "Ayeza Printed 3-Piece",
+    "color": "Maroon",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0652.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 653,
+    "sku": "MA-0653",
+    "name": "Mahira Printed 3-Piece",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0653.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 654,
+    "sku": "MA-0654",
+    "name": "Yumna Printed 3-Piece",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0654.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 655,
+    "sku": "MA-0655",
+    "name": "Aina Printed 3-Piece",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0655.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 656,
+    "sku": "MA-0656",
+    "name": "Esha Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0656.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 657,
+    "sku": "MA-0657",
+    "name": "Nida Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0657.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 658,
+    "sku": "MA-0658",
+    "name": "Fiza Printed 3-Piece",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0658.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 659,
+    "sku": "MA-0659",
+    "name": "Natasha Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0659.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 660,
+    "sku": "MA-0660",
+    "name": "Alishba Printed 3-Piece",
+    "color": "Grey",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0660.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 661,
+    "sku": "MA-0661",
+    "name": "Hina Printed 3-Piece",
+    "color": "Beige",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0661.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 662,
+    "sku": "MA-0662",
+    "name": "Sadia Printed 3-Piece",
+    "color": "Orange",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0662.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 663,
+    "sku": "MA-0663",
+    "name": "Aisha Printed 3-Piece",
+    "color": "Blue",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0663.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 664,
+    "sku": "MA-0664",
+    "name": "Bushra Printed 3-Piece",
+    "color": "Yellow",
+    "design": "Printed",
+    "image": "/images/mineen-arts-0664.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 665,
+    "sku": "MA-0665",
+    "name": "Rubina Digital Print Suit",
+    "color": "Red",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0665.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 666,
+    "sku": "MA-0666",
+    "name": "Farah Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0666.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 667,
+    "sku": "MA-0667",
+    "name": "Saira Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0667.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 668,
+    "sku": "MA-0668",
+    "name": "Naima Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0668.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 669,
+    "sku": "MA-0669",
+    "name": "Khadija Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0669.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 670,
+    "sku": "MA-0670",
+    "name": "Sumaiya Digital Print Suit",
+    "color": "Mustard",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0670.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 671,
+    "sku": "MA-0671",
+    "name": "Amna Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0671.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 672,
+    "sku": "MA-0672",
+    "name": "Maryam Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0672.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 673,
+    "sku": "MA-0673",
+    "name": "Iqra Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0673.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 674,
+    "sku": "MA-0674",
+    "name": "Rabia Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0674.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 675,
+    "sku": "MA-0675",
+    "name": "Areeba Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0675.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 676,
+    "sku": "MA-0676",
+    "name": "Laiba Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0676.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 677,
+    "sku": "MA-0677",
+    "name": "Mina Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0677.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 678,
+    "sku": "MA-0678",
+    "name": "Raea Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0678.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 679,
+    "sku": "MA-0679",
+    "name": "Hiba Digital Print Suit",
+    "color": "Mustard",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0679.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 680,
+    "sku": "MA-0680",
+    "name": "Javeria Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0680.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 681,
+    "sku": "MA-0681",
+    "name": "Kainat Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0681.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 682,
+    "sku": "MA-0682",
+    "name": "Madiha Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0682.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 683,
+    "sku": "MA-0683",
+    "name": "Umama Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0683.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 684,
+    "sku": "MA-0684",
+    "name": "Wajiha Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0684.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 685,
+    "sku": "MA-0685",
+    "name": "Zoya Digital Print Suit",
+    "color": "Mustard",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0685.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 686,
+    "sku": "MA-0686",
+    "name": "Nayab Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0686.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 687,
+    "sku": "MA-0687",
+    "name": "Roshni Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0687.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 688,
+    "sku": "MA-0688",
+    "name": "Mishal Digital Print Suit",
+    "color": "Teal",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0688.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 689,
+    "sku": "MA-0689",
+    "name": "Amina Digital Print Suit",
+    "color": "Mustard",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0689.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 690,
+    "sku": "MA-0690",
+    "name": "Hoor Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0690.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 691,
+    "sku": "MA-0691",
+    "name": "Gulfam Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0691.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 692,
+    "sku": "MA-0692",
+    "name": "Rabina Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0692.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 693,
+    "sku": "MA-0693",
+    "name": "Nabella Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0693.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 694,
+    "sku": "MA-0694",
+    "name": "Qurat Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0694.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 695,
+    "sku": "MA-0695",
+    "name": "Sibgha Digital Print Suit",
+    "color": "Mustard",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0695.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 696,
+    "sku": "MA-0696",
+    "name": "Tahmina Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0696.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 697,
+    "sku": "MA-0697",
+    "name": "Uzma Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0697.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 698,
+    "sku": "MA-0698",
+    "name": "Varda Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0698.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 699,
+    "sku": "MA-0699",
+    "name": "Warda Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0699.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 700,
+    "sku": "MA-0700",
+    "name": "Yasmeen Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0700.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 701,
+    "sku": "MA-0701",
+    "name": "Noor Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0701.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 702,
+    "sku": "MA-0702",
+    "name": "Ayesha Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0702.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 703,
+    "sku": "MA-0703",
+    "name": "Zara Digital Print Suit",
+    "color": "Grey",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0703.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 704,
+    "sku": "MA-0704",
+    "name": "Meera Digital Print Suit",
+    "color": "Red",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0704.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 705,
+    "sku": "MA-0705",
+    "name": "Aara Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0705.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 706,
+    "sku": "MA-0706",
+    "name": "Lamiya Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0706.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 707,
+    "sku": "MA-0707",
+    "name": "Kiran Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0707.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 708,
+    "sku": "MA-0708",
+    "name": "Saba Digital Print Suit",
+    "color": "Grey",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0708.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 709,
+    "sku": "MA-0709",
+    "name": "Rania Digital Print Suit",
+    "color": "Yellow",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0709.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 710,
+    "sku": "MA-0710",
+    "name": "Hania Digital Print Suit",
+    "color": "Orange",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0710.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 711,
+    "sku": "MA-0711",
+    "name": "Anaya Digital Print Suit",
+    "color": "Red",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0711.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 712,
+    "sku": "MA-0712",
+    "name": "Irama Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0712.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 713,
+    "sku": "MA-0713",
+    "name": "Samia Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0713.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 714,
+    "sku": "MA-0714",
+    "name": "Aleena Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0714.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 715,
+    "sku": "MA-0715",
+    "name": "Rida Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0715.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 716,
+    "sku": "MA-0716",
+    "name": "Emaan Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0716.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 717,
+    "sku": "MA-0717",
+    "name": "Jannat Digital Print Suit",
+    "color": "Black",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0717.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 718,
+    "sku": "MA-0718",
+    "name": "Komal Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0718.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 719,
+    "sku": "MA-0719",
+    "name": "Sana Digital Print Suit",
+    "color": "Blue",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0719.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 720,
+    "sku": "MA-0720",
+    "name": "Mawra Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0720.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 721,
+    "sku": "MA-0721",
+    "name": "Tuba Digital Print Suit",
+    "color": "Yellow",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0721.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 722,
+    "sku": "MA-0722",
+    "name": "Ayeza Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0722.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 723,
+    "sku": "MA-0723",
+    "name": "Mahira Digital Print Suit",
+    "color": "Red",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0723.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 724,
+    "sku": "MA-0724",
+    "name": "Yumna Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0724.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 725,
+    "sku": "MA-0725",
+    "name": "Aina Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0725.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 726,
+    "sku": "MA-0726",
+    "name": "Esha Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0726.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 727,
+    "sku": "MA-0727",
+    "name": "Nida Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0727.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 728,
+    "sku": "MA-0728",
+    "name": "Fiza Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0728.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 729,
+    "sku": "MA-0729",
+    "name": "Natasha Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0729.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 730,
+    "sku": "MA-0730",
+    "name": "Alishba Digital Print Suit",
+    "color": "Beige",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0730.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 731,
+    "sku": "MA-0731",
+    "name": "Hina Digital Print Suit",
+    "color": "Pink",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0731.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 732,
+    "sku": "MA-0732",
+    "name": "Sadia Digital Print Suit",
+    "color": "Yellow",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0732.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 733,
+    "sku": "MA-0733",
+    "name": "Aisha Digital Print Suit",
+    "color": "Maroon",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0733.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 734,
+    "sku": "MA-0734",
+    "name": "Bushra Digital Print Suit",
+    "color": "Teal",
+    "design": "Digital Print",
+    "image": "/images/mineen-arts-0734.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 735,
+    "sku": "MA-0735",
+    "name": "Rubina Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0735.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 736,
+    "sku": "MA-0736",
+    "name": "Farah Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0736.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 737,
+    "sku": "MA-0737",
+    "name": "Saira Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0737.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 738,
+    "sku": "MA-0738",
+    "name": "Naima Unstitched Fabric",
+    "color": "Orange",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0738.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 739,
+    "sku": "MA-0739",
+    "name": "Khadija Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0739.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 740,
+    "sku": "MA-0740",
+    "name": "Sumaiya Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0740.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 741,
+    "sku": "MA-0741",
+    "name": "Amna Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0741.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 742,
+    "sku": "MA-0742",
+    "name": "Maryam Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0742.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 743,
+    "sku": "MA-0743",
+    "name": "Iqra Unstitched Fabric",
+    "color": "Mustard",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0743.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 744,
+    "sku": "MA-0744",
+    "name": "Rabia Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0744.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 745,
+    "sku": "MA-0745",
+    "name": "Areeba Unstitched Fabric",
+    "color": "Teal",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0745.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 746,
+    "sku": "MA-0746",
+    "name": "Laiba Unstitched Fabric",
+    "color": "Purple",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0746.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 747,
+    "sku": "MA-0747",
+    "name": "Mina Unstitched Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0747.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 748,
+    "sku": "MA-0748",
+    "name": "Raea Unstitched Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0748.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 749,
+    "sku": "MA-0749",
+    "name": "Hiba Unstitched Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0749.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 750,
+    "sku": "MA-0750",
+    "name": "Javeria Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0750.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 751,
+    "sku": "MA-0751",
+    "name": "Kainat Unstitched Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0751.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 752,
+    "sku": "MA-0752",
+    "name": "Madiha Unstitched Fabric",
+    "color": "Mustard",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0752.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 753,
+    "sku": "MA-0753",
+    "name": "Umama Unstitched Fabric",
+    "color": "Teal",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0753.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 754,
+    "sku": "MA-0754",
+    "name": "Wajiha Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0754.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 755,
+    "sku": "MA-0755",
+    "name": "Zoya Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0755.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 756,
+    "sku": "MA-0756",
+    "name": "Nayab Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0756.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 757,
+    "sku": "MA-0757",
+    "name": "Roshni Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0757.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 758,
+    "sku": "MA-0758",
+    "name": "Mishal Unstitched Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0758.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 759,
+    "sku": "MA-0759",
+    "name": "Amina Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0759.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 760,
+    "sku": "MA-0760",
+    "name": "Hoor Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0760.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 761,
+    "sku": "MA-0761",
+    "name": "Gulfam Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0761.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 762,
+    "sku": "MA-0762",
+    "name": "Rabina Unstitched Fabric",
+    "color": "Teal",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0762.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 763,
+    "sku": "MA-0763",
+    "name": "Nabella Unstitched Fabric",
+    "color": "Pink",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0763.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 764,
+    "sku": "MA-0764",
+    "name": "Qurat Unstitched Fabric",
+    "color": "Orange",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0764.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 765,
+    "sku": "MA-0765",
+    "name": "Sibgha Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0765.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 766,
+    "sku": "MA-0766",
+    "name": "Tahmina Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0766.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 767,
+    "sku": "MA-0767",
+    "name": "Uzma Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0767.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 768,
+    "sku": "MA-0768",
+    "name": "Varda Unstitched Fabric",
+    "color": "Orange",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0768.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 769,
+    "sku": "MA-0769",
+    "name": "Warda Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0769.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 770,
+    "sku": "MA-0770",
+    "name": "Yasmeen Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0770.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 771,
+    "sku": "MA-0771",
+    "name": "Noor Unstitched Fabric",
+    "color": "Beige",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0771.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 772,
+    "sku": "MA-0772",
+    "name": "Ayesha Unstitched Fabric",
+    "color": "Beige",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0772.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 773,
+    "sku": "MA-0773",
+    "name": "Zara Unstitched Fabric",
+    "color": "Yellow",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0773.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 774,
+    "sku": "MA-0774",
+    "name": "Meera Unstitched Fabric",
+    "color": "Beige",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0774.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 775,
+    "sku": "MA-0775",
+    "name": "Aara Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0775.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 776,
+    "sku": "MA-0776",
+    "name": "Lamiya Unstitched Fabric",
+    "color": "Blue",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0776.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 777,
+    "sku": "MA-0777",
+    "name": "Kiran Unstitched Fabric",
+    "color": "Mustard",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0777.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 778,
+    "sku": "MA-0778",
+    "name": "Saba Unstitched Fabric",
+    "color": "Maroon",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0778.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 779,
+    "sku": "MA-0779",
+    "name": "Rania Unstitched Fabric",
+    "color": "Black",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0779.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 780,
+    "sku": "MA-0780",
+    "name": "Hania Unstitched Fabric",
+    "color": "Mustard",
+    "design": "Fabric",
+    "image": "/images/mineen-arts-0780.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 781,
+    "sku": "MA-0781",
+    "name": "Anaya Party Wear Suit",
+    "color": "Yellow",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0781.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 782,
+    "sku": "MA-0782",
+    "name": "Irama Party Wear Suit",
+    "color": "Blue",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0782.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 783,
+    "sku": "MA-0783",
+    "name": "Samia Party Wear Suit",
+    "color": "Pink",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0783.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 784,
+    "sku": "MA-0784",
+    "name": "Aleena Party Wear Suit",
+    "color": "Blue",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0784.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 785,
+    "sku": "MA-0785",
+    "name": "Rida Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0785.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 786,
+    "sku": "MA-0786",
+    "name": "Emaan Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0786.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 787,
+    "sku": "MA-0787",
+    "name": "Jannat Party Wear Suit",
+    "color": "Blue",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0787.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 788,
+    "sku": "MA-0788",
+    "name": "Komal Party Wear Suit",
+    "color": "Pink",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0788.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 789,
+    "sku": "MA-0789",
+    "name": "Sana Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0789.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 790,
+    "sku": "MA-0790",
+    "name": "Mawra Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0790.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 791,
+    "sku": "MA-0791",
+    "name": "Tuba Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0791.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 792,
+    "sku": "MA-0792",
+    "name": "Ayeza Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0792.jpg",
+    "badge": "New",
+    "featured": true
+  },
+  {
+    "id": 793,
+    "sku": "MA-0793",
+    "name": "Mahira Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0793.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 794,
+    "sku": "MA-0794",
+    "name": "Yumna Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0794.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 795,
+    "sku": "MA-0795",
+    "name": "Aina Party Wear Suit",
+    "color": "Mustard",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0795.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 796,
+    "sku": "MA-0796",
+    "name": "Esha Party Wear Suit",
+    "color": "Grey",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0796.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 797,
+    "sku": "MA-0797",
+    "name": "Nida Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0797.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 798,
+    "sku": "MA-0798",
+    "name": "Fiza Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0798.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 799,
+    "sku": "MA-0799",
+    "name": "Natasha Party Wear Suit",
+    "color": "Red",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0799.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 800,
+    "sku": "MA-0800",
+    "name": "Alishba Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0800.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 801,
+    "sku": "MA-0801",
+    "name": "Hina Party Wear Suit",
+    "color": "Maroon",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0801.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 802,
+    "sku": "MA-0802",
+    "name": "Sadia Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0802.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 803,
+    "sku": "MA-0803",
+    "name": "Aisha Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0803.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 804,
+    "sku": "MA-0804",
+    "name": "Bushra Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0804.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 805,
+    "sku": "MA-0805",
+    "name": "Rubina Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0805.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 806,
+    "sku": "MA-0806",
+    "name": "Farah Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0806.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 807,
+    "sku": "MA-0807",
+    "name": "Saira Party Wear Suit",
+    "color": "Grey",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0807.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 808,
+    "sku": "MA-0808",
+    "name": "Naima Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0808.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 809,
+    "sku": "MA-0809",
+    "name": "Khadija Party Wear Suit",
+    "color": "Maroon",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0809.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 810,
+    "sku": "MA-0810",
+    "name": "Sumaiya Party Wear Suit",
+    "color": "Grey",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0810.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 811,
+    "sku": "MA-0811",
+    "name": "Amna Party Wear Suit",
+    "color": "Pink",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0811.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 812,
+    "sku": "MA-0812",
+    "name": "Maryam Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0812.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 813,
+    "sku": "MA-0813",
+    "name": "Iqra Party Wear Suit",
+    "color": "Red",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0813.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 814,
+    "sku": "MA-0814",
+    "name": "Rabia Party Wear Suit",
+    "color": "Pink",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0814.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 815,
+    "sku": "MA-0815",
+    "name": "Areeba Party Wear Suit",
+    "color": "Red",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0815.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 816,
+    "sku": "MA-0816",
+    "name": "Laiba Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0816.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 817,
+    "sku": "MA-0817",
+    "name": "Mina Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0817.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 818,
+    "sku": "MA-0818",
+    "name": "Raea Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0818.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 819,
+    "sku": "MA-0819",
+    "name": "Hiba Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0819.jpg",
+    "badge": "Bestseller",
+    "featured": true
+  },
+  {
+    "id": 820,
+    "sku": "MA-0820",
+    "name": "Javeria Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0820.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 821,
+    "sku": "MA-0821",
+    "name": "Kainat Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0821.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 822,
+    "sku": "MA-0822",
+    "name": "Madiha Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0822.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 823,
+    "sku": "MA-0823",
+    "name": "Umama Party Wear Suit",
+    "color": "Beige",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0823.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 824,
+    "sku": "MA-0824",
+    "name": "Wajiha Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0824.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 825,
+    "sku": "MA-0825",
+    "name": "Zoya Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0825.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 826,
+    "sku": "MA-0826",
+    "name": "Nayab Party Wear Suit",
+    "color": "Mustard",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0826.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 827,
+    "sku": "MA-0827",
+    "name": "Roshni Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0827.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 828,
+    "sku": "MA-0828",
+    "name": "Mishal Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0828.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 829,
+    "sku": "MA-0829",
+    "name": "Amina Party Wear Suit",
+    "color": "Grey",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0829.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 830,
+    "sku": "MA-0830",
+    "name": "Hoor Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0830.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 831,
+    "sku": "MA-0831",
+    "name": "Gulfam Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0831.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 832,
+    "sku": "MA-0832",
+    "name": "Rabina Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0832.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 833,
+    "sku": "MA-0833",
+    "name": "Nabella Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0833.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 834,
+    "sku": "MA-0834",
+    "name": "Qurat Party Wear Suit",
+    "color": "Mustard",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0834.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 835,
+    "sku": "MA-0835",
+    "name": "Sibgha Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0835.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 836,
+    "sku": "MA-0836",
+    "name": "Tahmina Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0836.jpg",
+    "badge": "New",
+    "featured": false
+  },
+  {
+    "id": 837,
+    "sku": "MA-0837",
+    "name": "Uzma Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0837.jpg",
+    "badge": null,
+    "featured": true
+  },
+  {
+    "id": 838,
+    "sku": "MA-0838",
+    "name": "Varda Party Wear Suit",
+    "color": "Blue",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0838.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 839,
+    "sku": "MA-0839",
+    "name": "Warda Party Wear Suit",
+    "color": "Orange",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0839.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 840,
+    "sku": "MA-0840",
+    "name": "Yasmeen Party Wear Suit",
+    "color": "Black",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0840.jpg",
+    "badge": "Bestseller",
+    "featured": false
+  },
+  {
+    "id": 841,
+    "sku": "MA-0841",
+    "name": "Noor Party Wear Suit",
+    "color": "Pink",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0841.jpg",
+    "badge": null,
+    "featured": false
+  },
+  {
+    "id": 842,
+    "sku": "MA-0842",
+    "name": "Ayesha Party Wear Suit",
+    "color": "Purple",
+    "design": "Party Wear",
+    "image": "/images/mineen-arts-0842.jpg",
+    "badge": null,
+    "featured": false
+  }
+]

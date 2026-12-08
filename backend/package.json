@@ -1,0 +1,11 @@
+{
+  "name": "mineen-arts-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "REST API for the Mineen Arts storefront (no external dependencies)",
+  "scripts": {
+    "start": "node server.js",
+    "server": "node server.js"
+  }
+}
