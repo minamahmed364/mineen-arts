@@ -1,5 +1,18 @@
 {
-  "enquiries": [],
+  "enquiries": [
+    {
+      "id": "9f9a1f9c57a667a5",
+      "items": [
+        {
+          "id": 3,
+          "sku": "MA-0003",
+          "name": "Zara Embroidered Suit"
+        }
+      ],
+      "message": "Hello Mineen Arts! I'm interested in:\n• Zara Embroidered Suit (MA-0003) — Mustard, Embroidered, FREE SIZE\n\nPlease share price and delivery details. Thank you!",
+      "createdAt": "2026-12-08T16:50:49.169Z"
+    }
+  ],
   "contacts": [],
   "newsletter": [],
   "users": []

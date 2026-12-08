@@ -36,3 +36,4 @@ See [`frontend/README.md`](frontend/README.md) and [`backend/README.md`](backend
 1. Replace `WHATSAPP_NUMBER` and the placeholder social URLs in `frontend/src/App.jsx`.
 2. Replace the old image panels with clean, unwatermarked photos in `frontend/public/images/` if available.
 3. Add real prices to `frontend/src/data/products.js` / `backend/products.json` if needed.
+"# mineen-arts" 
